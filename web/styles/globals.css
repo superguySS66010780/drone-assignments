@@ -1,0 +1,82 @@
+/* Pretty Dark Dashboard Theme */
+:root{
+  --bg0:#0b1022; --bg1:#0e142b;
+  --card:#121936; --card-2:#182043; --border:#232c55;
+  --text:#dbe2ff; --muted:#94a3b8;
+  --primary:#5aa2ff; --primary-600:#3c82f6;
+  --shadow:0 20px 40px rgba(0,0,0,.45);
+}
+
+*{box-sizing:border-box}
+html,body,#__next{height:100%}
+body{
+  margin:0;
+  background:
+    radial-gradient(1200px 700px at -20% -10%, #111a3f 0%, transparent 60%),
+    radial-gradient(900px 600px at 110% -10%, #0e1535 0%, transparent 55%),
+    linear-gradient(180deg, var(--bg0), var(--bg1) 60%);
+  color:var(--text);
+  font:16px/1.65 Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+  letter-spacing:.2px;
+}
+
+.container{max-width:1100px;margin:34px auto 64px;padding:0 24px;}
+.header{display:flex;align-items:center;justify-content:center;margin-bottom:18px;}
+.nav{display:flex;gap:22px;flex-wrap:wrap;justify-content:center;}
+.nav a{
+  color:var(--text);text-decoration:none;font-weight:600;
+  padding:8px 14px;border-radius:10px;border:1px solid var(--border);
+  background:linear-gradient(180deg, rgba(255,255,255,.03), rgba(0,0,0,.05));
+  transition:.2s;
+}
+.nav a:hover{border-color:var(--primary);box-shadow:0 6px 18px rgba(59,130,246,.25);transform:translateY(-1px);}
+
+.card{
+  background:linear-gradient(180deg, var(--card), var(--card-2));
+  border:1px solid var(--border); border-radius:22px; box-shadow:var(--shadow);
+  padding:26px 26px 30px;
+}
+
+.title{
+  text-align:center;font-weight:800;font-size:28px;
+  background:linear-gradient(90deg,#7db2ff,#4190ff);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  margin:6px 0 18px;
+}
+
+.rule{height:1px;width:100%;background:linear-gradient(90deg,transparent,var(--border),transparent);margin:10px 0 22px;}
+
+ul.kv{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:14px;}
+ul.kv li{
+  border:1px solid var(--border);
+  background:linear-gradient(180deg, rgba(255,255,255,.02), rgba(0,0,0,.08));
+  padding:12px 14px;border-radius:12px;
+}
+
+.muted{color:var(--muted)}
+.row{display:flex;gap:14px;align-items:flex-end;flex-wrap:wrap;}
+
+label{font-weight:600;color:#cfe1ff}
+input[type="number"],input[type="text"]{
+  background:#0d1430;color:var(--text);border:1px solid var(--border);
+  padding:12px 14px;border-radius:12px;min-width:180px;outline:none;transition:.2s;
+}
+input[type="number"]:focus,input[type="text"]:focus{border-color:var(--primary);box-shadow:0 0 0 4px rgba(90,162,255,.18);}
+
+button{
+  appearance:none;border:0;cursor:pointer;
+  background:linear-gradient(180deg,var(--primary),var(--primary-600));
+  color:#fff;font-weight:800;letter-spacing:.2px;
+  padding:12px 16px;border-radius:12px;box-shadow:0 10px 24px rgba(60,130,246,.35);
+  transition:.15s;
+}
+button:hover{transform:translateY(-1px)}
+button:disabled{opacity:.6;filter:grayscale(.3);cursor:not-allowed}
+
+table{width:100%;border-collapse:separate;border-spacing:0}
+thead th{text-align:left;font-size:13px;letter-spacing:.4px;padding:12px 14px;color:#bcd1ff;border-bottom:1px solid var(--border)}
+tbody td{padding:12px 14px;border-top:1px solid rgba(255,255,255,.03)}
+tbody tr:nth-child(odd){background:rgba(255,255,255,.02)}
+.badge{display:inline-block;padding:4px 10px;border-radius:999px;border:1px solid var(--border);
+  background:linear-gradient(180deg, rgba(255,255,255,.05), rgba(0,0,0,.12));}
+.footer{margin-top:22px;text-align:center;color:var(--muted)}

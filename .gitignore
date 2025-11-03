@@ -1,0 +1,19 @@
+# node & build
+node_modules/
+**/node_modules/
+dist/
+.next/
+out/
+
+# env / secrets
+.env
+.env.*
+**/.env
+**/.env.*
+*.local
+
+# logs & misc
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.DS_Store
